@@ -1,0 +1,4 @@
+requests-html
+aiohttp
+python-telegram-bot==13.15
+scraperapi-sdk
