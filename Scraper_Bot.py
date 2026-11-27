@@ -324,7 +324,7 @@ class AmazonScraper(object):
     def bot_managment(self):
         while True:
             try:
-                updater = Updater('1826283154:AAGeN6Jz00FaMtvTu_0I9ulP3t3KYdJIkaw', use_context=True)
+                updater = Updater('<telegram bot token>', use_context=True)
                 dp = updater.dispatcher    
                 dp.add_handler(CommandHandler('help', self.help_))
                 dp.add_handler(CommandHandler('discount', self.update_discount))
